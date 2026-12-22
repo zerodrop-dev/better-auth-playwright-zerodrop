@@ -11,7 +11,7 @@
     "test:ui": "playwright test --ui"
   },
   "dependencies": {
-    "better-auth": "^1.0.0",
+    "better-auth": "^1.7.16",
     "next": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
