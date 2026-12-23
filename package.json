@@ -15,7 +15,7 @@
     "next": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "resend": "^4.0.0",
+    "resend": "^6.51.2",
     "@prisma/client": "^6.0.0"
   },
   "devDependencies": {
